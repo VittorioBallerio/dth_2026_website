@@ -11,7 +11,7 @@ This example shows how AI can be used to create an entirely fictional business i
 
 The problem is widespread in Denmark. According to the Danish National Centre for IT Crime (NCIK), the number of reported cases involving fake webshops increased from 823 in 2024 to 1,582 in 2025, a rise of 92%. The police report explains that many fake webshops have professional designs, credible images, prices and sales conditions, often created with the help of AI. Many advertise electronics and attract customers through social media, especially Facebook.
 
-2. Who and what is involved?
+Who and what is involved?
 
 Several people, organisations and technologies are connected in this type of scam.
 
@@ -33,7 +33,7 @@ These actors are connected through a chain of actions. Criminals use AI to creat
 
 The result can be financial losses for consumers, damage to trust in online shopping and unfair competition for legitimate Danish businesses.
 
-3. What does AI change?
+ What does AI change?
 
 Online shopping scams existed before artificial intelligence became widely available. However, AI changes how easily criminals can create convincing fake businesses.
 
@@ -45,7 +45,7 @@ AI also makes it easier to produce large amounts of advertising content and adap
 
 The main change is therefore not that online shopping scams are completely new, but that AI makes them faster, cheaper and more convincing. It reduces the effort required to create a believable identity, making it harder for consumers to distinguish a legitimate business from a fraudulent one.
 
-4. How could we stop it, and what else would change?
+How could we stop it, and what else would change?
 
 One possible solution is to improve the detection of fraudulent websites through AI-based security tools. These tools could analyse websites and advertisements and look for suspicious characteristics, such as recently created domains, fake company information, unrealistic prices, copied images and suspicious customer reviews.
 
